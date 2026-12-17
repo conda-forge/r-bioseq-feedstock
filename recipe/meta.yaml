@@ -3,7 +3,7 @@
 
 package:
   name: r-bioseq
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4ee23adb2ba67e42620c1db0f22ecf7692f0f944c81c88b9f48af6397653286e
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
